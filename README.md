@@ -6,7 +6,7 @@ How different are the economic futures of children growing up in the same city? 
 
 ## Project overview
 
-This project examines how race, parental income, and neighborhood characteristics relate to long-term economic outcomes. Drawing on the [Opportunity Atlas](https://opportunityatlas.org/), U.S. Census Bureau, and Social Capital Atlas, I conducted neighborhood-level geographic analysis, compared economic mobility across birth cohorts, and benchmarked local trends against national figures.
+This project examines how race, parental income, and neighborhood characteristics relate to long-term economic outcomes. Drawing on the [Opportunity Atlas](https://opportunityatlas.org/), [Social Capital Atlas](https://www.socialcapital.org/), and [U.S. Census Bureau](https://data.census.gov/), I conducted neighborhood-level geographic analysis, compared economic mobility across birth cohorts, and benchmarked local trends against national figures.
 
 I also explored the historical roots of racial segregation and disparities in homeownership by comparing Cleveland’s 1940 redlining map with 2020 demographic maps. The analysis further explores how housing discrimination, unequal educational opportunities, and differences in social networks may contribute to persistent economic inequality across generations.
 
@@ -36,5 +36,5 @@ These findings inform policy recommendations targeting residential segregation, 
 ## Data Sources
 
 - [Opportunity Atlas](https://www.opportunityatlas.org/)
-- [Social Capital Atlas](https://www.socialcapital.org/)
-- [U.S. Census Bureau](https://data.census.gov/)
+- 
+- 
