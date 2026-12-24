@@ -32,9 +32,3 @@ These findings inform policy recommendations targeting residential segregation, 
 ## Repository Content
 
 - [Final research paper](./Income%20Inequality%20Final%20Project.pdf), including geographic visualizations, quantitative findings, literature review, and policy recommendations.
-
-## Data Sources
-
-- [Opportunity Atlas](https://www.opportunityatlas.org/)
-- 
-- 
